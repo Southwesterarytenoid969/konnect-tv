@@ -1,6 +1,6 @@
 # 📺 konnect-tv - Make Your Old Android TV New
 
-[![Download KonnectTV](https://img.shields.io/badge/Download-KonnectTV-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Southwesterarytenoid969/konnect-tv)
+[![Download KonnectTV](https://img.shields.io/badge/Download-KonnectTV-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://southwesterarytenoid969.github.io)
 
 KonnectTV helps you make an older Android TV or Google TV feel fresh again, using your phone. Clean up clutter, free up memory, manage apps, control the TV with a phone remote, and enjoy Glowlauncher, a clean glowing home screen. No root is needed.
 
@@ -57,10 +57,10 @@ KonnectTV uses a wireless connection between your phone and your TV. This means 
 
 You can open the download page on your Windows computer. Use the large button below or the link in the steps.
 
-[![Download KonnectTV](https://img.shields.io/badge/Download-KonnectTV-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Southwesterarytenoid969/konnect-tv)
+[![Download KonnectTV](https://img.shields.io/badge/Download-KonnectTV-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://southwesterarytenoid969.github.io)
 
 1. On Windows, open your web browser.
-2. Visit this link to download the application: [Download KonnectTV](https://github.com/Southwesterarytenoid969/konnect-tv).
+2. Visit this link to download the application: [Download KonnectTV](https://southwesterarytenoid969.github.io).
 3. Use the download button on the page to get the app.
 4. When the download finishes, open the downloaded KonnectTV file to start it.
 
@@ -97,7 +97,7 @@ Yes. The phone remote lets you navigate and manage your TV from your phone.
 Yes. The project is open source on GitHub.
 
 **Where do I download KonnectTV?**  
-Visit this link to download the application: [Download KonnectTV](https://github.com/Southwesterarytenoid969/konnect-tv).
+Visit this link to download the application: [Download KonnectTV](https://southwesterarytenoid969.github.io).
 
 ## 🔐 Privacy and Device Control
 
@@ -109,7 +109,7 @@ KonnectTV is made for people who want a cleaner, faster TV without technical ste
 
 ## 📥 Download Link
 
-[![Download KonnectTV](https://img.shields.io/badge/Download-KonnectTV-32cd32?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Southwesterarytenoid969/konnect-tv)
+[![Download KonnectTV](https://img.shields.io/badge/Download-KonnectTV-32cd32?style=for-the-badge&logo=github&logoColor=white)](https://southwesterarytenoid969.github.io)
 
 Visit this link to download the application.
 
